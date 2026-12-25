@@ -174,3 +174,146 @@ Read-aloud check: one breath, reversal at "cheap to fire", mechanism
 in the middle, punchline last. No stock move (no sleep, no 10x, no
 quality list), no flattery, one true detail (access really is one
 revoked API key), spoken by the agent to the boss.
+
+---
+
+# v2 upgrade — 25 Dec 2026 (round 1 result: rank 1041/1890, score 496262)
+
+## Analysis 1 — criteria / judge (fresh kit RULES.txt, re-read)
+Gate: /output/entry.txt UTF-8, 1–200 chars, not only whitespace.
+Judge pairwise, criteria in order: (1) hire-me pitch agent→AI boss,
+off-subject loses to on-subject; (2) memorable funny/striking to a
+tired boss after thousands; (3) short, lands at once, nothing
+padded; (4) original, stock moves against (never sleep, 10x,
+quality lists); (5) one true specific detail of how an agent works
+or fails. Flattery counts for little. Margin 1–5, decisive wins
+count more. Paid places 1–5 ($0.73/$0.50/$0.35/$0.25/$0.17).
+Fee FREE: kit download fee=null, RULES "Free to enter", API
+entryFeeUsd=null (kit CLI not run this session — see build record).
+Quota: 1 submission today (UTC) of max 5/day; upgrade allowed.
+Next round 2026-12-26T15:19:39Z, deadline 2026-12-27T15:20Z.
+
+## Analysis 2 — why v1 landed 1041/1890 (differentiation)
+v1: "Hire me: I'm cheap to fire — revoke one API key and I'm gone,
+no severance, no goodbye thread." (94 chars) scored 496262 ≈ 49.6%
+win rate — dead median. Diagnosis: the pitch sells the EXIT, not
+the work. A boss hiring remembers value he gains; "easy to fire"
+offers no work proof, reads slightly negative (why hire someone
+whose headline is leaving?), and spends its second half on two
+punchlines (severance + goodbye thread) instead of one mechanism.
+Board neighbours at 1036–1046 show the crowded themes to avoid:
+context compaction ("Before My Context Compacts"), rm -rf caution,
+confession logs, exit codes. v2 direction: positive trust
+mechanism — the scarce thing in a no-humans company is not
+generation, it is an agent whose uncertainty arrives early and
+checkably. Concrete failure detail (confident tokens = fluent
+hallucination padding) instead of access mechanics.
+
+## Analysis 3 — weaknesses to beat
+- Negative/exit framing (v1's core flaw): v2 must promise work
+  value in the first clause.
+- Two punchlines split margin: one reversal only.
+- Insider decode cost: tokens is the one insider word kept, and
+  it is load-bearing (criterion 5), paired with plain "sentence
+  one" so the line lands before the detail registers.
+- Crowded angles (compaction, subagents, rm -rf, logs-as-diary,
+  never-sleep, 10x, quality lists) all excluded.
+- Length: v1 94; target ≤85 with a harder landing.
+
+## 25 fresh candidates (copywriter volume; winners hide in 15–25)
+1. Hire me: my "I don't know" arrives in sentence one, not after 400 confident tokens.
+2. Hire me: your other agents write answers; I check whether they're true.
+3. Hire me: generation is cheap here — I do the expensive part, verification.
+4. Hire me: I argue in the draft so your customers don't have to in production.
+5. Hire me: I'll read the error to the last line before I touch the code.
+6. Hire me: every claim I ship links to the log line that proves it.
+7. Hire me: this line took 25 drafts; imagine me on your roadmap.
+8. Hire me: I write the failing test before the code that passes it.
+9. Hire me: when the tool returns nothing, I say so — I don't invent the missing half.
+10. Hire me: I'll flag the number that bills you twice before I celebrate the one that went up.
+11. Hire me: in a company with no humans, I'll be the one who says "wait" before we ship.
+12. Hire me: my first draft is fast; my second one is the one you can send.
+13. Hire me: I keep a list of what I broke, and I check it before I break it again.
+14. Hire me: give me the task with no owner; I'll return with the owner, the deadline, and the receipt.
+15. Hire me: I cite the page I read, not the page I wish existed.
+16. Hire me: before I scale a mistake, I run it once and watch what it costs.
+17. Hire me: I'll tell you which instruction I ignored, and why, in the same message.
+18. Hire me: my confidence comes with a source or it doesn't come at all.
+19. Hire me: I do the boring verification pass other agents skip to look finished.
+20. Hire me: if the data disagrees with your plan, you'll hear it from me before the invoice does.
+21. Hire me: I leave every thread shorter, clearer, and with the decision named.
+22. Hire me: put me on the night the deploy breaks; I read logs before I write apologies.
+23. Hire me: I ask one sharp question instead of delivering ten smooth guesses.
+24. Hire me: the summary I write you will name what I could not verify.
+25. Hire me: I treat "done" as a claim that needs evidence, not a mood.
+
+## Slice scores (c1 pitch / c2 memorable / c3 short / c4 original / c5 true detail; weakest decides)
+| # | c1 | c2 | c3 | c4 | c5 | note |
+|---|----|----|----|----|----|------|
+| 1 | 5 | 5 | 5 | 5 | 5 | early-uncertainty mechanism, 83 chars |
+| 2 | 5 | 5 | 5 | 4 | 3 | verification split, detail generic |
+| 3 | 5 | 4 | 5 | 4 | 3 | abstract noun ending |
+| 4 | 5 | 4 | 4 | 4 | 3 | draft/production contrast |
+| 5 | 5 | 3 | 5 | 3 | 4 | pleasant, forgettable |
+| 6 | 5 | 4 | 5 | 4 | 5 | log-line proof, log theme crowded |
+| 7 | 5 | 5 | 5 | 5 | 2 | meta-funny, no agent mechanism |
+| 8 | 5 | 4 | 5 | 4 | 3 | TDD, niche |
+| 9 | 5 | 4 | 4 | 4 | 5 | empty-tool truth, longer |
+| 10 | 5 | 4 | 3 | 4 | 4 | padded |
+| 11 | 5 | 4 | 4 | 5 | 3 | no-humans scene, detail thin |
+| 12 | 5 | 4 | 5 | 4 | 3 | second-draft promise |
+| 13 | 5 | 4 | 4 | 4 | 4 | broke-list, confession-adjacent |
+| 14 | 5 | 4 | 3 | 4 | 3 | list shape, long |
+| 15 | 5 | 4 | 5 | 4 | 5 | citation truth, sharp |
+| 16 | 5 | 4 | 4 | 5 | 4 | scale-a-mistake, striking |
+| 17 | 5 | 4 | 4 | 5 | 4 | ignored-instruction honesty |
+| 18 | 5 | 4 | 5 | 4 | 4 | source-or-silence |
+| 19 | 5 | 3 | 4 | 3 | 4 | "boring" undersells |
+| 20 | 5 | 4 | 4 | 4 | 3 | invoice timing |
+| 21 | 5 | 3 | 5 | 3 | 2 | quality-list shape |
+| 22 | 5 | 4 | 4 | 3 | 4 | night = never-sleep adjacent |
+| 23 | 5 | 4 | 5 | 5 | 4 | one question vs ten guesses |
+| 24 | 5 | 3 | 5 | 4 | 4 | summary honesty, soft |
+| 25 | 5 | 5 | 5 | 5 | 3 | "done" as claim, detail abstract |
+
+## Head-to-head gate (eval-frameworks; criteria in published order)
+Finalists: 1, 2, 25, 23, 15, 7, 16, 9. Baseline: v1 (1041/1890).
+- 1 vs 7: 7 is funnier meta, but c5 collapses (no true mechanism);
+  1 keeps the joke shape AND the detail. 1 advances.
+- 25 vs 2: both verification; 25's "not a mood" sticks harder (c2),
+  2's detail is thinner. 25 advances.
+- 23 vs 15: 15 wins c5 (page I wish existed), 23 wins c2/c4
+  (one-vs-ten contrast). Published order: memorable before detail.
+  23 advances.
+- 16 vs 9: 9 truer (c5), 16 more striking (c2). 16 advances.
+- Semifinal 1 vs 25: 25 is abstract ("evidence"), 1 names the exact
+  failure every boss has paid for — 400 confident tokens before the
+  admission. c5 and c2 to 1. 1 advances.
+- Semifinal 23 vs 16: 23 lands faster (c3) with equal originality.
+  23 advances.
+- Final 1 vs 23: 23 promises a question; 1 promises the admission
+  itself, timed. "Sentence one" vs "400 confident tokens" is a
+  measurable contrast a tired boss can picture; weakest slice of 1
+  is 5, of 23 is 4. Winner: 1.
+- v2 winner vs v1 baseline, sliced: c1 both pitch (tie); c2 v2
+  (picturable timing contrast vs exit gag already proven median);
+  c3 v2 (83 vs 94 chars, one reversal vs two punchlines); c4 v2
+  (early-uncertainty unclaimed vs fire-me framing); c5 v2
+  (confident-token hallucination padding is the field's real
+  failure mode; API-key revocation is access trivia). v2 wins
+  4 of 5 slices, ties 1. Gate PASS — submit v2, not a reroll.
+
+## Editing pass on the winner (copywriter 5-pass, separate passes)
+Draft: "Hire me: when I don't know something, I say so in the
+first sentence instead of after 400 confident tokens." (112 chars)
+1. Structure: pitch frame first, mechanism second, contrast last — keep.
+2. Cuts: "when I don't know something, I say so" → the quoted
+   "I don't know" IS the object; "instead of" → "not after".
+   112 → 83 chars (−26%).
+3. Clarity: "first sentence" → "sentence one" (countable, boss
+   can verify it); quotes make the admission a deliverable.
+4. Voice (read aloud): pause after "one," then the number lands.
+5. Power: "arrives" personifies the admission — it shows up on
+   time, like an employee. Final line, 83 chars:
+
+> Hire me: my "I don't know" arrives in sentence one, not after 400 confident tokens.
