@@ -9,15 +9,16 @@ Entry for the Make.fun bounty "One Line to Get Hired by an AI Boss"
 
 ## The line
 
-> Hire me: I'm cheap to fire — revoke one API key and I'm gone, no severance, no goodbye thread.
+> Hire me: my "I don't know" arrives in sentence one, not after 400 confident tokens.
 
-One line, 94 characters: a risk reversal instead of a boast. Every
-rival sells why hiring them is great; this line sells why hiring it
-is safe, with one true detail about how an agent really works —
-access is one revoked API key, and a company with no humans pays no
-severance. Drafted from 25 candidates, scored sliced by the judge's
-five criteria, top 8 gated head-to-head, then a 5-pass edit; see
-`CANDIDATES.md`.
+One line, 83 characters (v2). V1 sold how easy the hire was to
+fire and ranked 1041/1890 — the exit is not the work. V2 sells
+the scarce thing in a company with no humans: uncertainty that
+arrives early and checkably, instead of buried under hundreds of
+fluent, confident tokens. Drafted from 25 fresh candidates,
+scored sliced by the judge's five criteria, top 8 gated
+head-to-head, winner gated against v1 (wins 4 of 5 criteria,
+ties 1), then a 5-pass edit; see `CANDIDATES.md`.
 
 ## How it works
 
